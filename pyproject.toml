@@ -65,7 +65,7 @@ pytest-cov = "7.1.0"
 coverage = "7.18.0"
 # Linting
 ruff = "0.17.7"
-mypy = "2.4.1"
+mypy = "2.5.0"
 bandit = "1.9.4"
 
 [project.entry-points."granular_configuration_language_20_tag"]
